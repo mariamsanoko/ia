@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion Admin | MSIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="login" class="auth-body">
+  <div class="ambient-orb ambient-orb-left"></div>
+  <div class="ambient-orb ambient-orb-right"></div>
+
+  <main class="auth-layout">
+    <section class="auth-card">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">MSIA</span>
+        <span class="brand-copy">Espace administration</span>
+      </a>
+      <p class="eyebrow">Connexion</p>
+      <h1 class="auth-title">Acceder au back-office admin</h1>
+      <p class="auth-copy">
+        Connectez-vous pour modifier les images, les coordonnees, les liens Stripe
+        et les programmes visibles sur le site.
+      </p>
+      <form class="auth-form" data-login-form>
+        <label>
+          Email admin
+          <input type="email" name="email" placeholder="admin@msia.fr" required>
+        </label>
+        <label>
+          Mot de passe
+          <input type="password" name="password" placeholder="••••••••" required>
+        </label>
+        <button class="button button-primary" type="submit">Se connecter</button>
+        <p class="auth-hint">Acces de demo: <strong>admin@msia.fr</strong> / <strong>msia-admin</strong></p>
+        <p class="form-message" data-login-message></p>
+      </form>
+      <a class="button button-secondary" href="index.html">Retour au site</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

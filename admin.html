@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin MSIA | Contenus, images et paiements</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  >
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body data-page="admin" class="admin-body">
+  <div class="ambient-orb ambient-orb-left"></div>
+  <div class="ambient-orb ambient-orb-right"></div>
+
+  <div class="page-shell admin-shell">
+    <header class="site-header admin-header">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">MSIA</span>
+        <span class="brand-copy">Back-office contenus et ventes</span>
+      </a>
+      <div class="nav-actions">
+        <a class="button button-secondary" href="../index.html">Voir le site</a>
+        <button class="button button-primary" type="button" data-logout-button>Se deconnecter</button>
+      </div>
+    </header>
+
+    <main class="admin-layout">
+      <section class="admin-panel admin-intro">
+        <p class="eyebrow">Administration</p>
+        <h1 class="admin-title">Gerer les programmes, les images et les liens Stripe</h1>
+        <p>
+          Ce back-office front-end enregistre les contenus dans le navigateur. Vous pouvez
+          mettre a jour les textes clefs, les visuels, les coordonnees de contact et les
+          liens de paiement Stripe sans toucher au code HTML.
+        </p>
+      </section>
+
+      <section class="admin-grid">
+        <article class="admin-panel">
+          <h2>Coordonnees</h2>
+          <form data-contact-settings-form class="admin-form">
+            <label>
+              Telephone
+              <input type="text" name="phone" placeholder="+33 6 00 00 00 00">
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="hello@msia-studio.fr">
+            </label>
+            <label>
+              Localisation
+              <input type="text" name="location" placeholder="Paris, Lyon et sessions a distance">
+            </label>
+            <button class="button button-primary" type="submit">Enregistrer les coordonnees</button>
+            <p class="form-message" data-contact-settings-message></p>
+          </form>
+        </article>
+
+        <article class="admin-panel">
+          <h2>Images du site</h2>
+          <form data-image-settings-form class="admin-form">
+            <label>
+              Hero
+              <input type="file" name="hero" accept="image/*">
+            </label>
+            <label>
+              Galerie 1
+              <input type="file" name="gallery1" accept="image/*">
+            </label>
+            <label>
+              Galerie 2
+              <input type="file" name="gallery2" accept="image/*">
+            </label>
+            <label>
+              Galerie 3
+              <input type="file" name="gallery3" accept="image/*">
+            </label>
+            <button class="button button-primary" type="submit">Charger les images</button>
+            <p class="form-message" data-image-settings-message></p>
+          </form>
+        </article>
+      </section>
+
+      <section class="admin-panel">
+        <h2>Programmes et paiements Stripe</h2>
+        <p class="admin-copy">
+          Renseignez un lien Stripe Payment Link ou une URL Checkout par programme.
+          Les boutons de reservation du site redirigeront automatiquement vers ces liens.
+        </p>
+        <form data-program-settings-form class="admin-form admin-form-programs">
+          <div class="program-admin-grid" data-program-admin-grid></div>
+          <button class="button button-primary" type="submit">Enregistrer les programmes</button>
+          <p class="form-message" data-program-settings-message></p>
+        </form>
+      </section>
+
+      <section class="admin-panel">
+        <h2>Reinitialiser</h2>
+        <p class="admin-copy">Restaurer les contenus de demonstration si besoin.</p>
+        <button class="button button-secondary" type="button" data-reset-button>Restaurer les donnees par defaut</button>
+        <p class="form-message" data-reset-message></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>
